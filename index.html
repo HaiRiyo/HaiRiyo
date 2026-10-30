@@ -32,6 +32,30 @@ nav ul li a:hover{color:#f5f5f7}
 .card p{font-size:.95rem;color:#c0c0c5;line-height:1.6}
 .divider{border:none;border-top:1px solid rgba(255,255,255,.08);margin:0 40px}
 footer{text-align:center;padding:40px 20px;color:#6e6e73;font-size:.8rem;display:flex;flex-direction:column;align-items:center;gap:12px}
+
+/* Zuhause: private services, opened directly by the visitor. */
+html{scroll-padding-top:90px}
+a:focus-visible{outline:2px solid #d6c3a9;outline-offset:6px}
+.home-intro{padding-bottom:0}
+.home-label{display:inline-block;margin-bottom:20px;color:#d6c3a9;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+.home-cards{padding-top:32px}
+.home-card{display:flex;flex-direction:column;text-decoration:none;color:inherit;min-width:0}
+.home-icon{width:32px;height:32px;margin-bottom:22px;color:#d6c3a9}
+.home-card p{flex:1}
+.home-open{display:flex;justify-content:space-between;align-items:center;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:.9rem;color:#f5f5f7}
+@media(max-width:640px){
+nav{height:auto;min-height:64px;padding:14px 20px;flex-wrap:wrap;gap:14px}
+nav ul{width:100%;justify-content:space-between;gap:10px}
+nav ul li a{font-size:.8rem}
+html{scroll-padding-top:120px}
+.hero h1{font-size:3.5rem}
+.section{padding:70px 20px}
+.section h2{font-size:2.2rem}
+.home-intro{padding-bottom:0}
+.cards{grid-template-columns:1fr;padding:32px 20px}
+.divider{margin:0 20px}
+}
+@media(prefers-reduced-motion:reduce){.hero-logo{animation:none}.card,.hero .btn{transition:none}}
 </style>
 </head>
 <body>
@@ -43,6 +67,7 @@ footer{text-align:center;padding:40px 20px;color:#6e6e73;font-size:.8rem;display
 <ul>
 <li><a href="#about">Über mich</a></li>
 <li><a href="#features">Bereiche</a></li>
+<li><a href="#zuhause">Zuhause</a></li>
 <li><a href="#contact">Kontakt</a></li>
 </ul>
 </nav>
@@ -66,6 +91,35 @@ footer{text-align:center;padding:40px 20px;color:#6e6e73;font-size:.8rem;display
 <div class="card"><div class="icon">&#128161;</div><h3>Interessen</h3><p>Was begeistert dich? Deine Hobbys, Leidenschaften und Themen.</p></div>
 <div class="card"><div class="icon">&#128640;</div><h3>Projekte</h3><p>Zeige deine Projekte, Ideen oder Errungenschaften der Welt.</p></div>
 </div>
+</section>
+<hr class="divider"/>
+<section id="zuhause" aria-labelledby="home-title">
+<div class="section home-intro">
+<span class="home-label">Unser Zuhause</span>
+<h2 id="home-title">Alles an einem Ort.</h2>
+<p>Smart Home, Netzwerk und Status – mit einem Klick erreichbar.<br>Im Heimnetz direkt. Unterwegs mit verbundenem Tailscale.</p>
+</div>
+<div class="cards home-cards">
+<a class="card home-card" href="https://zuhause.tail5733b2.ts.net:8443" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
+<svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg>
+<h3>Home Assistant</h3>
+<p>Geräte steuern, Räume verwalten und das Zuhause im Blick behalten.</p>
+<span class="home-open">Smart Home öffnen <span aria-hidden="true">↗</span></span>
+</a>
+<a class="card home-card" href="https://zuhause.tail5733b2.ts.net:8444" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
+<svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 8 3v6c0 4-4 7-8 9-4-2-8-5-8-9V6Z"/><path d="m8 12 3 3 5-6"/></svg>
+<h3>AdGuard</h3>
+<p>DNS-Anfragen ansehen und Filter für unser Heimnetz verwalten.</p>
+<span class="home-open">AdGuard öffnen <span aria-hidden="true">↗</span></span>
+</a>
+<a class="card home-card" href="https://zuhause.tail5733b2.ts.net:8445" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">
+<svg class="home-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+<h3>Uptime Kuma</h3>
+<p>Verfügbarkeit unserer Dienste und bisherige Ausfälle prüfen.</p>
+<span class="home-open">Monitoring öffnen <span aria-hidden="true">↗</span></span>
+</a>
+</div>
+<p style="text-align:center;color:#c0c0c5;font-size:.85rem;padding:0 20px 60px">Die Dienste öffnen sich in einem neuen Tab. Ihre jeweilige Anmeldung bleibt erforderlich.</p>
 </section>
 <hr class="divider"/>
 <section class="section" id="contact">
